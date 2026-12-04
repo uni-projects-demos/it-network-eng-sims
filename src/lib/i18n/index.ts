@@ -1,5 +1,6 @@
 import { type Writable, writable } from "svelte/store";
 import english from "./locales/en.json";
+import { localeTag } from "./names.ts";
 
 export type Locale = string;
 export type TranslationParams = Record<string, string | number | undefined>;
@@ -111,7 +112,8 @@ export function translate(
 }
 
 export async function setLocale(code: Locale): Promise<void> {
-  const nxt: Locale = code === FB_LOCALE || loaders.has(code) ? code : FB_LOCALE;
+  const candidate: Locale = code === "nso" ? "ns" : code;
+  const nxt: Locale = candidate === FB_LOCALE || loaders.has(candidate) ? candidate : FB_LOCALE;
 
   await loadLocale(nxt);
   locale.set(nxt);
@@ -119,7 +121,7 @@ export async function setLocale(code: Locale): Promise<void> {
   if (typeof document !== "undefined") {
     const root: HTMLElement = document.documentElement;
 
-    root.lang = nxt;
+    root.lang = localeTag(nxt);
     root.dir = isLocaleRTL(nxt) ? "rtl" : "ltr";
     root.dataset.locale = nxt;
   }
@@ -131,4 +133,4 @@ export async function setLocale(code: Locale): Promise<void> {
   }
 }
 
-export { localeDisplayName } from "./names.ts";
+export { localeDisplayLabel, localeDisplayName, localeTag } from "./names.ts";

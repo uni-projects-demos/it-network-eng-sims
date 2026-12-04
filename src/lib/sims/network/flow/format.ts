@@ -1,3 +1,5 @@
+import { localeTag } from "#lib/i18n/names.ts";
+
 const numFormats: Map<string, Intl.NumberFormat> = new Map<string, Intl.NumberFormat>();
 
 function formatter(code: string, style: "number" | "duration" | "percent"): Intl.NumberFormat {
@@ -13,7 +15,7 @@ function formatter(code: string, style: "number" | "duration" | "percent"): Intl
       options.style = "percent";
     }
     try {
-      format = new Intl.NumberFormat(code, options);
+      format = new Intl.NumberFormat(localeTag(code), options);
     } catch {
       format = new Intl.NumberFormat("en", options);
     }

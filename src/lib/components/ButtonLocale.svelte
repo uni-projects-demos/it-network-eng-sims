@@ -3,7 +3,9 @@ import { onMount } from "svelte";
 import {
   type Locale,
   locale,
+  localeDisplayLabel,
   localeDisplayName,
+  localeTag,
   setLocale,
   supportedLocales,
   translate,
@@ -13,30 +15,34 @@ let dialog: HTMLDialogElement | undefined;
 let search: string = "";
 
 let cur: Locale;
-let displayNames: Record<Locale, string>;
+let displayNames: Record<Locale, ReturnType<typeof localeDisplayLabel>>;
 let query: string;
 let filtered: Locale[];
 
 $: cur = $locale;
 
 $: displayNames = Object.fromEntries(
-  supportedLocales.map((code: Locale): [Locale, string] => [code, localeDisplayName(code, cur)]),
-) as Record<Locale, string>;
+  supportedLocales.map((code: Locale) => [code, localeDisplayLabel(code, cur)]),
+);
 
 $: query = search.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
 
-$: filtered = supportedLocales.filter((code: Locale): boolean =>
-  `${displayNames[code]} ${code}`
-    .normalize("NFD")
-    .replace(/\p{M}/gu, "")
-    .toLowerCase()
-    .includes(query),
-);
+$: filtered = supportedLocales
+  .filter((code: Locale): boolean =>
+    `${displayNames[code].name} ${localeDisplayName(code, code)} ${localeDisplayName(code, "en")} ${code} ${localeTag(code)}`
+      .normalize("NFD")
+      .replace(/\p{M}/gu, "")
+      .toLowerCase()
+      .includes(query),
+  )
+  .sort((a: Locale, b: Locale): number =>
+    displayNames[a].name.localeCompare(displayNames[b].name, localeTag(cur)),
+  );
 
 onMount((): void => {
   try {
     const saved: string | null = localStorage.getItem("network-sim-locale");
-    if (saved !== null && supportedLocales.includes(saved)) {
+    if (saved !== null) {
       void setLocale(saved);
     }
   } catch {}
@@ -141,7 +147,7 @@ async function choose(code: Locale): Promise<void> {
             aria-pressed={code === cur}
             onclick={() => choose(code)}
           >
-            <span class="min-w-0 overflow-hidden text-ellipsis whitespace-nowrap" lang={code}>{displayNames[code]}</span>
+            <span class="min-w-0 overflow-hidden text-ellipsis whitespace-nowrap" lang={displayNames[code].lang}>{displayNames[code].name}</span>
             <small class="flex-none text-[.66rem] text-[var(--muted-text)] uppercase">{code}</small>
           </button>
         {/each}

@@ -1,319 +1,50 @@
-export const engLocaleNames: Readonly<Record<string, string>> = {
-  aa: "Afar",
-  ab: "Abkhazian",
-  adun: "Adûnaic",
-  ae: "Avestan",
-  af: "Afrikaans",
-  ak: "Akan",
-  akk: "Akkadian",
-  am: "Amharic",
-  an: "Aragonese",
-  ang: "Old English",
-  ar: "Arabic",
-  arc: "Aramaic",
-  arn: "Mapuche",
-  as: "Assamese",
-  ast: "Asturian",
-  av: "Avaric",
-  ay: "Aymara",
-  ayr: "Central Aymara",
-  az: "Azerbaijani",
-  ba: "Bashkir",
-  ban: "Balinese",
-  be: "Belarusian",
-  bem: "Bemba",
-  bg: "Bulgarian",
-  bho: "Bhojpuri",
-  bi: "Bislama",
-  bm: "Bambara",
-  bn: "Bangla",
-  bo: "Tibetan",
-  br: "Breton",
-  brx: "Bodo",
-  bs: "Bosnian",
-  ca: "Catalan",
-  ce: "Chechen",
-  ceb: "Cebuano",
-  ch: "Chamorro",
-  chg: "Chagatai",
-  chr: "Cherokee",
-  ckb: "Central Kurdish",
-  co: "Corsican",
-  cop: "Coptic",
-  cr: "Cree",
-  cs: "Czech",
-  cu: "Church Slavic",
-  cv: "Chuvash",
-  cy: "Welsh",
-  da: "Danish",
-  de: "German",
-  doi: "Dogri",
-  dum: "Middle Dutch",
-  dv: "Divehi",
-  dz: "Dzongkha",
-  ee: "Ewe",
-  egy: "Ancient Egyptian",
-  el: "Greek",
-  elx: "Elamite",
-  en: "English",
-  enm: "Middle English",
-  eo: "Esperanto",
-  es: "Spanish",
-  et: "Estonian",
-  ett: "Etruscan",
-  eu: "Basque",
-  fa: "Persian",
-  ff: "Fula",
-  fi: "Finnish",
-  fil: "Filipino",
-  fj: "Fijian",
-  fo: "Faroese",
-  fr: "French",
-  frm: "Middle French",
-  fro: "Old French",
-  fur: "Friulian",
-  fy: "Western Frisian",
-  ga: "Irish",
-  gd: "Scottish Gaelic",
-  gez: "Geʽez",
-  gkm: "Medieval Greek",
-  gl: "Galician",
-  gmh: "Middle High German",
-  gmy: "Mycenaean Greek",
-  gn: "Guarani",
-  goh: "Old High German",
-  got: "Gothic",
-  grc: "Ancient Greek",
-  gu: "Gujarati",
-  gv: "Manx",
-  ha: "Hausa",
-  haw: "Hawaiian",
-  hbo: "Ancient Hebrew",
-  he: "Hebrew",
-  hi: "Hindi",
-  hil: "Hiligaynon",
-  hit: "Hittite",
-  ho: "Hiri Motu",
-  hr: "Croatian",
-  ht: "Haitian Creole",
-  hu: "Hungarian",
-  hy: "Armenian",
-  hz: "Herero",
-  ia: "Interlingua",
-  id: "Indonesian",
-  ie: "Interlingue",
-  ig: "Igbo",
-  ii: "Sichuan Yi",
-  ik: "Inupiaq",
-  ilo: "Iloko",
-  io: "Ido",
-  is: "Icelandic",
-  it: "Italian",
-  iu: "Inuktitut",
-  ja: "Japanese",
-  jv: "Javanese",
-  ka: "Georgian",
-  kab: "Kabyle",
-  kaw: "Kawi",
-  kg: "Kongo",
-  kha: "Khasi",
-  kho: "Khotanese",
-  khuz: "Khuzdul",
-  ki: "Kikuyu",
-  kj: "Kuanyama",
-  kk: "Kazakh",
-  kl: "Kalaallisut",
-  km: "Khmer",
-  kn: "Kannada",
-  ko: "Korean",
-  kok: "Konkani",
-  kr: "Kanuri",
-  ks: "Kashmiri",
-  ku: "Kurdish",
-  kv: "Komi",
-  kw: "Cornish",
-  ky: "Kyrgyz",
-  la: "Latin",
-  lad: "Ladino",
-  lb: "Luxembourgish",
-  lg: "Ganda",
-  li: "Limburgish",
-  lmo: "Lombard",
-  ln: "Lingala",
-  lo: "Lao",
-  lt: "Lithuanian",
-  ltc: "Late Middle Chinese",
-  lu: "Luba-Katanga",
-  lus: "Mizo",
-  lv: "Latvian",
-  lzh: "Literary Chinese",
-  mad: "Madurese",
-  mai: "Maithili",
-  mando: "Mando’a",
-  mg: "Malagasy",
-  mga: "Middle Irish",
-  mh: "Marshallese",
-  mi: "Māori",
-  min: "Minangkabau",
-  mk: "Macedonian",
-  ml: "Malayalam",
-  mn: "Mongolian",
-  mni: "Manipuri",
-  mr: "Marathi",
-  ms: "Malay",
-  mt: "Maltese",
-  my: "Burmese",
-  na: "Nauru",
-  nap: "Neapolitan",
-  nb: "Norwegian Bokmål",
-  nci: "Classical Nahuatl",
-  nd: "North Ndebele",
-  nds: "Low German",
-  ne: "Nepali",
-  ng: "Ndonga",
-  nl: "Dutch",
-  nn: "Norwegian Nynorsk",
-  no: "Norwegian",
-  non: "Old Norse",
-  nr: "South Ndebele",
-  nso: "Northern Sotho",
-  nv: "Navajo",
-  nwc: "Classical Newari",
-  ny: "Nyanja",
-  oc: "Occitan",
-  och: "Old Chinese",
-  ofs: "Old Frisian",
-  oge: "Old Georgian",
-  oj: "Ojibwa",
-  ojp: "Old Japanese",
-  om: "Oromo",
-  or: "Odia",
-  orv: "Old Russian",
-  os: "Ossetic",
-  osp: "Old Spanish",
-  osx: "Old Saxon",
-  ota: "Ottoman Turkish",
-  otk: "Old Turkish",
-  oty: "Old Tamil",
-  oui: "Old Uighur",
-  pa: "Punjabi",
-  pal: "Pahlavi",
-  pam: "Pampanga",
-  peo: "Old Persian",
-  phn: "Phoenician",
-  pi: "Pali",
-  pl: "Polish",
-  prg: "Old Prussian",
-  pro: "Old Provençal",
-  ps: "Pashto",
-  pt: "Portuguese",
-  qu: "Quechua",
-  quc: "Kʼicheʼ",
-  qya: "Quenya",
-  rm: "Romansh",
-  rn: "Rundi",
-  ro: "Romanian",
-  rom: "Romany",
-  ru: "Russian",
-  rw: "Kinyarwanda",
-  sa: "Sanskrit",
-  sam: "Samaritan Aramaic",
-  sat: "Santali",
-  sc: "Sardinian",
-  scn: "Sicilian",
-  sco: "Scots",
-  sd: "Sindhi",
-  se: "Northern Sami",
-  sg: "Sango",
-  sga: "Old Irish",
-  sh: "Serbo-Croatian",
-  si: "Sinhala",
-  sjn: "Sindarin",
-  sk: "Slovak",
-  sl: "Slovenian",
-  sm: "Samoan",
-  sn: "Shona",
-  so: "Somali",
-  sog: "Sogdian",
-  sq: "Albanian",
-  sr: "Serbian",
-  ss: "Swati",
-  st: "Southern Sotho",
-  su: "Sundanese",
-  sux: "Sumerian",
-  sv: "Swedish",
-  sw: "Swahili",
-  syc: "Classical Syriac",
-  szl: "Silesian",
-  ta: "Tamil",
-  tcy: "Tulu",
-  te: "Telugu",
-  tg: "Tajik",
-  th: "Thai",
-  ti: "Tigrinya",
-  tk: "Turkmen",
-  tl: "Tagalog",
-  tlh: "Klingon",
-  tn: "Tswana",
-  to: "Tongan",
-  tr: "Turkish",
-  ts: "Tsonga",
-  tt: "Tatar",
-  tw: "Twi",
-  ty: "Tahitian",
-  tzm: "Central Atlas Tamazight",
-  ug: "Uyghur",
-  uga: "Ugaritic",
-  uk: "Ukrainian",
-  ur: "Urdu",
-  uz: "Uzbek",
-  ve: "Venda",
-  vec: "Venetian",
-  vi: "Vietnamese",
-  vo: "Volapük",
-  wa: "Walloon",
-  war: "Waray",
-  wo: "Wolof",
-  xcl: "Classical Armenian",
-  xct: "Classical Tibetan",
-  xh: "Xhosa",
-  yi: "Yiddish",
-  yo: "Yoruba",
-  yue: "Cantonese",
-  za: "Zhuang",
-  zh: "Chinese",
-  zu: "Zulu",
-};
+import languageNames from "./language-names.json";
 
-const preciseNames: ReadonlySet<string> = new Set(["ayr", "gez", "prg", "sh", "sog", "tl", "tw"]);
-const displayNames: Map<string, Intl.DisplayNames> = new Map<string, Intl.DisplayNames>();
+const names: Readonly<Record<string, Readonly<Record<string, string>>>> = languageNames;
 
-function displayNamesFor(displayLocale: string): Intl.DisplayNames {
-  let formatter: Intl.DisplayNames | undefined = displayNames.get(displayLocale);
-  if (formatter === undefined) {
-    try {
-      formatter = new Intl.DisplayNames([displayLocale], { type: "language", fallback: "none" });
-    } catch {
-      formatter = new Intl.DisplayNames(["en"], { type: "language", fallback: "none" });
-    }
-    displayNames.set(displayLocale, formatter);
-  }
-  return formatter;
+export const engLocaleNames: Readonly<Record<string, string>> = languageNames.en;
+
+interface LocaleLabel {
+  name: string;
+  lang: string;
 }
 
-export function localeDisplayName(code: string, displayLocale: string): string {
-  const fallback: string = engLocaleNames[code] ?? code;
+const displayNames: Map<string, Intl.DisplayNames> = new Map<string, Intl.DisplayNames>();
 
-  if (preciseNames.has(code)) {
-    return fallback;
+export function localeTag(code: string): string {
+  return code === "ns" ? "nso" : code;
+}
+
+export function localeDisplayLabel(code: string, displayLocale: string): LocaleLabel {
+  const key: string = code === "nso" ? "ns" : code;
+  const active: string = displayLocale === "nso" ? "ns" : displayLocale;
+  const tag: string = localeTag(active);
+  const bundled: string | undefined = names[active]?.[key];
+  if (bundled) {
+    return { name: bundled, lang: tag };
   }
 
   try {
-    const name: string | undefined = displayNamesFor(displayLocale).of(code);
-    if (name !== undefined && name.toLowerCase() !== code.toLowerCase()) {
-      return name;
+    if (Intl.DisplayNames.supportedLocalesOf([tag]).length > 0) {
+      let formatter: Intl.DisplayNames | undefined = displayNames.get(tag);
+      if (formatter === undefined) {
+        formatter = new Intl.DisplayNames([tag], { type: "language", fallback: "none" });
+        displayNames.set(tag, formatter);
+      }
+      const name: string | undefined = formatter.of(localeTag(key));
+      if (name !== undefined && name.toLowerCase() !== localeTag(key).toLowerCase()) {
+        return { name, lang: tag };
+      }
     }
   } catch {}
 
-  return fallback;
+  const native: string | undefined = names[key]?.[key];
+  if (native) {
+    return { name: native, lang: localeTag(key) };
+  }
+  return { name: engLocaleNames[key] ?? key, lang: "en" };
+}
+
+export function localeDisplayName(code: string, displayLocale: string): string {
+  return localeDisplayLabel(code, displayLocale).name;
 }

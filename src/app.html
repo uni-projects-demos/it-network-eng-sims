@@ -3,6 +3,25 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Interactive IT network engineering simulations of TCP and UDP file transfer, RIP and OSPF routing, wireless sensor networks and network flow optimisation. Supports over 100 language locales." />
+    <meta name="author" content="Adam Ross" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://uni-projects-demos.github.io/it-network-eng-sims/" />
+    <link rel="icon" href="https://github.com/r055a.png" />
+    <link rel="apple-touch-icon" href="https://github.com/r055a.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="IT Network Engineering Simulations" />
+    <meta property="og:description" content="Interactive IT network engineering simulations of TCP and UDP file transfer, RIP and OSPF routing, wireless sensor networks and network flow optimisation. Supports over 100 language locales." />
+    <meta property="og:image" content="https://github.com/r055a.png" />
+    <meta property="og:image:alt" content="Adam's GitHub avatar" />
+    <meta property="og:url" content="https://uni-projects-demos.github.io/it-network-eng-sims/" />
+    <meta property="og:locale" content="en_NZ" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:url" content="https://uni-projects-demos.github.io/it-network-eng-sims/" />
+    <meta name="twitter:title" content="IT Network Engineering Simulations" />
+    <meta name="twitter:description" content="Interactive IT network engineering simulations of TCP and UDP file transfer, RIP and OSPF routing, wireless sensor networks and network flow optimisation. Supports over 100 language locales." />
+    <meta name="twitter:image" content="https://github.com/r055a.png" />
+    <meta name="twitter:image:alt" content="Adam's GitHub avatar" />
     <meta name="theme-color" content="#0b1218" data-light="#f5f7fa" data-dark="#0b1218" />
     <script>
       (() => {
@@ -13,8 +32,6 @@
           root.classList.toggle('dark', isDark);
           root.dataset.theme = isDark ? 'dark' : 'light';
           root.style.colorScheme = isDark ? 'dark' : 'light';
-          const locale = localStorage.getItem('network-sim-locale');
-          if (locale) { root.lang = locale; root.dataset.locale = locale; }
         } catch {}
       })();
     </script>
@@ -25,6 +42,32 @@
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-3EWHT32WJP');
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "IT Network Engineering Simulations",
+        "url": "https://uni-projects-demos.github.io/it-network-eng-sims/",
+        "description": "Interactive IT network engineering simulations of TCP and UDP file transfer, RIP and OSPF routing, wireless sensor networks and network flow optimisation. Supports over 100 language locales.",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript and WebAssembly",
+        "inLanguage": "en",
+        "featureList": [
+          "TCP file transfer simulation",
+          "UDP file transfer simulation",
+          "RIP routing simulation",
+          "OSPF routing simulation",
+          "Wireless sensor network simulation",
+          "Network flow optimisation"
+        ],
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "University Projects Demos",
+          "url": "https://uni-projects-demos.github.io/"
+        }
+      }
     </script>
     %sveltekit.head%
   </head>
